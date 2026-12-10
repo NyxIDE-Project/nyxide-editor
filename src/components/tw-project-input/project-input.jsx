@@ -12,7 +12,7 @@ const PROJECT_BASE = 'https://editor.nyxdev.app/player#';
 
 const messages = defineMessages({
     tooltip: {
-        defaultMessage: 'Copy and paste a Scratch project link here!',
+        defaultMessage: 'Enter an existing NyxIDE project here!',
         description: 'Project ID input tooltip',
         id: 'tw.input.tooltip'
     }
